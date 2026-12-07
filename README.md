@@ -22,13 +22,13 @@ This project collects real-time Wi-Fi Received Signal Strength Indicator (RSSI) 
 ## Experimental Results
 
 ### 1. AR Baseline
-![AR Baseline Results](Ket_Qua_AR_Baseline.png)
+<img width="3496" height="3225" alt="Ket_Qua_AR_Baseline" src="https://github.com/user-attachments/assets/2c8c6f62-43a2-4108-a5e3-d2a848e23d7b" />
 
 ### 2. LSTM Model
-![LSTM Results](Ket_Qua_LSTM.png)
+<img width="3496" height="3225" alt="Ket_Qua_LSTM" src="https://github.com/user-attachments/assets/e880d573-22ba-4609-9656-70987bf43d4b" />
 
 ### 3. GRU Model
-![GRU Results](Ket_Qua_GRU.png)
+<img width="3496" height="3225" alt="Ket_Qua_GRU" src="https://github.com/user-attachments/assets/089c31bb-a8af-4d84-a076-2825ce813c82" />
 
 ## Usage
 
